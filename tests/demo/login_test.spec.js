@@ -1,8 +1,8 @@
-import { test, expect } from '@playwright/test';
-import { LoginPage } from '../pages/login_page.spec.js';
+import { test } from '@playwright/test';
+import { LoginPage } from '../pages/login_page.js';
 
 test('sauce demo test', async ({ page }) => {
     const loginPage = new LoginPage(page);
     await loginPage.goto();
     await loginPage.login('standard_user', 'secret_sauce');
-})
+});
